@@ -132,19 +132,6 @@ Move Counter
 
 Counts number of tile movements.
 
-🧪 Sample Image Mode
-
-You can use:
-
-sampleImage.jpg
-
-Or upload your own image.
-
-Best images:
-
-Square images
-High resolution
-Clear visuals
 🎯 Learning Outcomes
 
 Through this project, you will learn:

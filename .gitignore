@@ -1,0 +1,82 @@
+# -----------------------------
+# Python Bytecode Files
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -----------------------------
+# Virtual Environment
+# -----------------------------
+venv/
+env/
+ENV/
+.venv/
+
+# -----------------------------
+# Python Distribution Files
+# -----------------------------
+build/
+dist/
+*.egg-info/
+
+# -----------------------------
+# IDE / Editor Files
+# -----------------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# -----------------------------
+# OS Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+
+# -----------------------------
+# Temporary Files
+# -----------------------------
+*.tmp
+*.temp
+
+# -----------------------------
+# Cache Files
+# -----------------------------
+.cache/
+
+# -----------------------------
+# Jupyter Notebook Checkpoints
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# Python Test / Coverage
+# -----------------------------
+.coverage
+htmlcov/
+
+# -----------------------------
+# Image Output (Optional)
+# Uncomment if your program generates output images
+# -----------------------------
+# output/
+# screenshots/
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+.env
+
+# -----------------------------
+# Large Files (Optional)
+# -----------------------------
+*.zip
+*.rar
